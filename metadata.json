@@ -1,0 +1,6 @@
+{
+  "name": "Rhema Consultoria — Catálogo",
+  "description": "Catálogo de prestadores de serviços com busca por categoria, seleção para envio via WhatsApp, painel administrativo, exportação CSV e impressão em PDF.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
